@@ -1,0 +1,44 @@
+/* src/components/Tarjeta.css */
+
+.tarjeta-estilo { 
+  background-color: #ffffff !important; /* Fuerza el fondo blanco de la tarjeta */
+  border: 1px solid #e5e4e7; 
+  border-radius: 8px; 
+  padding: 24px 16px; 
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05); 
+  text-align: center; 
+  width: 250px; 
+  box-sizing: border-box;
+} 
+
+/* Fuerza el color oscuro para el título dentro de la tarjeta */
+.tarjeta-titulo { 
+  color: #08060d !important; 
+  font-size: 22px;
+  font-weight: 500;
+  margin: 0 0 10px 0; 
+} 
+
+/* Fuerza el color gris oscuro para el párrafo */
+.tarjeta-estilo p {
+  color: #6b6375 !important;
+  font-size: 14px;
+  margin: 0 0 15px 0;
+  line-height: 1.4;
+}
+
+/* El botón azul/morado */
+.tarjeta-boton { 
+  background-color: #646cff; 
+  color: #ffffff !important; 
+  border: none; 
+  padding: 8px 16px; 
+  border-radius: 4px; 
+  cursor: pointer; 
+  font-weight: bold; 
+  font-size: 13px;
+} 
+
+.tarjeta-boton:hover { 
+  background-color: #535bf2; 
+}

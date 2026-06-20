@@ -1,0 +1,17 @@
+/* src/components/Footer.css */
+
+.app-footer {
+  width: 100%;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: auto; /* Mantiene el footer abajo del todo */
+  box-sizing: border-box;
+}
+
+.app-footer p {
+  color: #ea3131 !important; /* <--- AQUÍ: Cambia solo la letra a blanco brillante */
+  font-size: 14px;
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  letter-spacing: 0.5px;
+}

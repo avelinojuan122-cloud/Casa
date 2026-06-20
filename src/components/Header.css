@@ -1,0 +1,40 @@
+/* src/components/Header.css */
+
+.app-header {
+  width: 100%;
+  text-align: center;
+  padding: 20px 0;
+  box-sizing: border-box;
+}
+
+/* El título principal en letra pegada */
+.app-header h2 {
+  font-family: 'Brush Script MT', 'Comic Sans MS', cursive; /* <-- Letra pegada/manuscrita */
+  color: #ffffff; 
+  font-size: 42px; /* La hacemos más grande porque la letra pegada suele verse más pequeña */
+  font-weight: 500;
+  margin: 0 0 5px 0;
+  letter-spacing: 1px;
+}
+
+/* El contenedor de navegación */
+.app-header nav {
+  font-family: 'Brush Script MT', 'Comic Sans MS', cursive; /* <-- Menú también en letra pegada */
+  color: #646cff; 
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Los enlaces individuales */
+.app-header nav a {
+  color: #646cff; 
+  text-decoration: none; 
+  margin: 0 12px;
+  transition: color 0.2s ease;
+}
+
+/* Efecto hover */
+.app-header nav a:hover {
+  color: #535bf2;
+  text-decoration: underline;
+}
